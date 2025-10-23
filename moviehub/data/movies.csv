@@ -1,0 +1,61 @@
+movie_id,title,genres,imdb_rating
+1,The Matrix,Action|Sci-Fi|English,8.7
+2,Inception,Action|Sci-Fi|Thriller|English,8.8
+3,Interstellar,Adventure|Drama|Sci-Fi|English,8.6
+4,The Dark Knight,Action|Crime|Drama|English,9.0
+5,Parasite,Drama|Thriller|Korean,8.6
+6,La La Land,Comedy|Drama|Music|English,8.0
+7,Spirited Away,Animation|Adventure|Family|Japanese,8.6
+8,Avengers: Endgame,Action|Adventure|Sci-Fi|English,8.4
+9,Whiplash,Drama|Music|English,8.5
+10,The Godfather,Crime|Drama|English,9.2
+11,Toy Story,Animation|Adventure|Comedy|English,8.3
+12,Mad Max: Fury Road,Action|Adventure|Sci-Fi|English,8.1
+13,Joker,Crime|Drama|Thriller|English,8.4
+14,Coco,Animation|Adventure|Family|English,8.4
+15,Her,Drama|Romance|Sci-Fi|English,8.0
+16,Soorarai Pottru,Drama|Biography|Tamil,8.7
+17,Jai Bhim,Crime|Drama|Tamil,8.9
+18,Vikram (2022),Action|Thriller|Tamil,8.3
+19,Kaithi,Action|Thriller|Tamil,8.4
+20,96,Drama|Romance|Tamil,8.6
+21,Super Deluxe,Drama|Thriller|Tamil,8.1
+22,Asuran,Action|Drama|Tamil,8.4
+23,Master,Action|Thriller|Tamil,7.3
+24,Vada Chennai,Action|Crime|Drama|Tamil,8.4
+25,Baahubali: The Beginning,Action|Drama|Telugu,8.0
+26,Baahubali 2: The Conclusion,Action|Drama|Telugu,8.2
+27,RRR,Action|Drama|Telugu,7.8
+28,Mahanati,Biography|Drama|Telugu,8.2
+29,Agent Sai Srinivasa Athreya,Comedy|Mystery|Thriller|Telugu,8.1
+30,Ala Vaikunthapurramuloo,Action|Drama|Musical|Telugu,7.3
+31,Jersey,Drama|Sport|Telugu,8.5
+32,Eega,Action|Fantasy|Thriller|Telugu,7.7
+33,Arjun Reddy,Drama|Romance|Telugu,8.0
+34,Pushpa: The Rise,Action|Crime|Drama|Telugu,7.6
+35,Pushpa 2: The Rule,Action|Crime|Drama|Telugu,7.8
+36,KGF: Chapter 1,Action|Crime|Drama|Telugu,8.2
+37,KGF: Chapter 2,Action|Crime|Drama|Telugu,8.0
+38,Magadheera,Action|Drama|Fantasy|Telugu,7.8
+39,Rangasthalam,Action|Drama|Telugu,8.2
+40,Bharat Ane Nenu,Action|Drama|Telugu,7.4
+41,Maharshi,Action|Drama|Telugu,7.6
+42,Sarileru Neekevvaru,Action|Comedy|Drama|Telugu,7.2
+43,Ala Vaikunthapurramuloo,Action|Drama|Musical|Telugu,7.3
+44,Vakeel Saab,Action|Drama|Telugu,7.5
+45,Khiladi,Action|Comedy|Drama|Telugu,7.1
+46,Akhanda,Action|Drama|Telugu,7.3
+47,Valimai,Action|Crime|Drama|Telugu,7.0
+48,Beast,Action|Comedy|Thriller|Telugu,6.8
+49,Radhe Shyam,Drama|Romance|Sci-Fi|Telugu,6.5
+50,Acharya,Action|Drama|Telugu,6.9
+51,Sarkaru Vaari Paata,Action|Drama|Telugu,6.7
+52,Bheemla Nayak,Action|Drama|Telugu,7.4
+53,F3: Fun and Frustration,Comedy|Drama|Telugu,6.8
+54,Major,Action|Drama|War|Telugu,7.9
+55,Sita Ramam,Drama|Romance|Telugu,8.3
+56,Ante Sundaraniki,Comedy|Drama|Romance|Telugu,7.6
+57,Virupaksha,Horror|Mystery|Thriller|Telugu,7.2
+58,Dasara,Action|Drama|Telugu,7.1
+59,Waltair Veerayya,Action|Drama|Telugu,6.9
+60,Varisu,Action|Drama|Telugu,6.8
